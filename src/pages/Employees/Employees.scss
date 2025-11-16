@@ -1,0 +1,155 @@
+@use "../../assets/images/colors";
+.employees {
+  display: grid;
+  height: 100%;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  box-sizing: border-box;
+  min-height: 0;
+
+  @media (max-width: 1700px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (max-width: 1400px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 1030px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.employee {
+  position: relative;
+  background-color: colors.$white;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+
+  &__link {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+  }
+
+  &__top {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+  }
+
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: colors.$gray-light;
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  &__infoLine {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  &__infoTitle {
+    font-weight: bold;
+  }
+
+  &__avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+  }
+
+  &__name {
+    font-weight: bold;
+  }
+
+  &__job {
+    font-weight: lighter;
+    color: colors.$gray;
+  }
+
+  &__status {
+    padding: 5px 20px;
+    border-radius: 20px;
+    text-transform: uppercase;
+
+    &--Processing {
+      background-color: colors.$violet;
+    }
+    &--Selected {
+      background-color: colors.$blue;
+    }
+    &--Rejected {
+      background-color: colors.$red;
+    }
+    &--New {
+      background-color: colors.$green;
+    }
+  }
+
+  &__button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: colors.$yellow;
+  }
+
+  &__quickActions {
+    background: none;
+    gap: 20px;
+  }
+
+}
+
+.employeeQuickActions {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+  height: 100%;
+
+  &__element {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: colors.$white;
+    padding: 10px;
+    border-radius: 10px;
+    height: 100%;
+  }
+
+  &__icon {
+    background-color: #d6f379;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
+
+.employeeBlockTitle {
+  font-size: 24px;
+}

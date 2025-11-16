@@ -1,0 +1,92 @@
+@use "../../assets/images/colors";
+
+.header {
+    display: flex;
+    justify-content: space-between;
+  margin-bottom: 20px;
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__location {
+    font-weight: bold;
+    font-size: 24px;
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+  }
+}
+
+.headerSearch {
+  max-width: 300px;
+  max-height: 40px;
+  background-color: colors.$white;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 15px;
+  gap: 10px;
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__line {
+    width: 1px;
+    height: 25px;
+    background-color: colors.$gray;
+  }
+
+  &__input {
+    all: unset;
+    font-size: 16px;
+  }
+}
+
+.headerNotifications {
+  width: 40px;
+  height: 40px;
+  background-color: colors.$white;
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+
+  &__icon {
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__newAlert {
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: colors.$red-info;
+    border-radius: 50px;
+  }
+}

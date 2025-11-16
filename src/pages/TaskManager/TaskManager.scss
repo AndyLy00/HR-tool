@@ -1,0 +1,39 @@
+.App {
+  padding: 20px;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+}
+
+.lane {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  min-height: 400px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.lane-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card {
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: grab;
+}
+
+.taskManager {
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,360 @@
+@use "../../assets/images/colors";
+
+.dashboardBlockTitle {
+  font-size: 24px;
+}
+
+.dashboard {
+  display: grid;
+  height: 100%;
+  grid-template-rows: minmax(150px, 170px) auto;
+  gap: 20px;
+  box-sizing: border-box;
+  min-height: 0;
+
+  &__firstRow {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  &__secondRow {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    min-height: 0;
+  }
+
+  &__firstColumn {
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+    gap: 20px;
+    min-height: 0;
+  }
+
+  &__secondColumn {
+    display: grid;
+    grid-template-rows: 2fr auto;
+    gap: 20px;
+    min-height: 0;
+  }
+
+  &__miniRow {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    min-height: fit-content;
+    height: auto;
+  }
+
+  &__element {
+    background-color: colors.$white;
+    border-radius: 20px;
+    padding: 20px;
+    gap: 10px;
+
+    &--1 {
+      background-color: colors.$violet;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    &--2 {
+      background-color: colors.$green;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    &--3 {
+      background-color: colors.$orange;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    &--4 {
+      background-color: colors.$blue;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    &--5 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 0;
+    }
+    &--6 {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      height: 100%;
+    }
+    &--7 {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      height: 100%;
+      gap: 20px;
+      min-height: 0;
+      min-width: 0;
+    }
+    &--8 {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      background: none;
+    }
+    &--9 {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+}
+
+.dashboardStatistics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  &__top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+  }
+
+  &__icon {
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__title {
+    font-size: 18px;
+  }
+
+  &__link {
+    background-color: white;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__number {
+    font-weight: bold;
+    font-size: 32px;
+    align-self: end;
+  }
+}
+
+.hirringApplications {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__share {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: colors.$yellow;
+    border: none;
+  }
+
+  &__list {
+    display: grid;
+    grid-auto-rows: min-content;
+    gap: 20px;
+    overflow-y: auto;
+    height: 100%;
+    padding-right: 5px;
+  }
+
+  &__applicant {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+  }
+
+  &__applicantInfo {
+    width: 100%;
+  }
+
+  &__location {
+    font-style: italic;
+    color: colors.$gray;
+  }
+
+  &__job {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    text-wrap: nowrap;
+  }
+
+}
+
+.newsEvents {
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  &__link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: colors.$gray-light;
+    border-radius: 100px;
+    width: 24px;
+    height: 24px;
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+  &__list {
+    display: grid;
+    grid-auto-rows: min-content;
+    overflow-y: auto;
+    height: 100%;
+    padding-right: 5px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    min-width: 0;
+  }
+  @media (max-width: 1680px) {
+    &__list {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+  &__element {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    min-width: 0;
+  }
+  &__data {
+    padding: 10px;
+    border-radius: 8px;
+    width: 60px;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+  }
+  &__info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 10px;
+    min-width: 0;
+  }
+  &__title {
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  &__description {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.hirringUpdates {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+  height: 100%;
+
+  &__element {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: colors.$white;
+    padding: 10px;
+    border-radius: 10px;
+    height: 100%;
+  }
+
+  &__icon {
+    background-color: #d6f379;
+    border-radius: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 24px;
+      height: 24px;
+      svg {
+        width: 24px;
+        height: 24px;
+      }
+  }
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+  min-height: 0;
+
+  &__element {
+    background-color: colors.$gray-light;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    border-radius: 10px;
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
